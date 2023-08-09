@@ -315,8 +315,13 @@ Array
 > 部分登录类型还会返回个别数据,如需返回原数据请使用 `getUserInfo()` 方法
 
 
+### 配置文件
+[配置文件](https://github.com/majiameng/OAuth2/wiki/Config)
+
+
+
 ### 版本修复
-查看[更新日志](https://github.com/majiameng/OAuth2/wiki/Update-log)
+[更新日志](https://github.com/majiameng/OAuth2/wiki/Update-log)
 
 
 
