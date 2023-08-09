@@ -27,7 +27,7 @@ Integrating many third party login interfaces, including qq-login、wx-login、s
 * [Installation](https://github.com/majiameng/OAuth2/wiki/Installation)
 * [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
 * [Contributing Guide](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
-
+* [Update log](https://github.com/majiameng/OAuth2/wiki/Update-log)
 
 ## 通用第三方登录说明文档
 
@@ -55,7 +55,6 @@ Integrating many third party login interfaces, including qq-login、wx-login、s
 
 
 > 注：Google、facebook、twitter等这些国外平台需要海外或者HK服务器才能回调成功
-
 
 ### Installation
 
@@ -327,9 +326,6 @@ Array
 ```
 > 部分登录类型还会返回个别数据,如需返回原数据请使用 `getUserInfo()` 方法
 
-
-## 版本修复
-[更新日志](https://github.com/majiameng/OAuth2/wiki/Update-log)
 
 
 ## Star History
