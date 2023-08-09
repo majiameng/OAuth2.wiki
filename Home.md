@@ -17,9 +17,19 @@
 > 大家如果有问题要交流，就发在这里吧： [OAuth2](https://github.com/majiameng/OAuth2/issues/1) 交流 或发邮件 666@majiameng.com
 
 
-# Integrating many third party login interfaces, including qq-login、wx-login、sina-login、github-login、alipay-login、aliyum-login、douyin-login and so on
+Integrating many third party login interfaces, including qq-login、wx-login、sina-login、github-login、alipay-login、aliyum-login、douyin-login and so on
 
-# 通用第三方登录说明文档
+# Documentation
+
+## You can find the tinymeng/oauth documentation on the website. Check out the Getting Started page for a quick overview.
+
+* [Getting Started](https://github.com/majiameng/OAuth2/wiki)
+* [Installation](https://github.com/majiameng/OAuth2/wiki/Installation)
+* [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
+* [Contributing Guide](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
+
+
+## 通用第三方登录说明文档
 
 
 | Gateways |               登录名称               |      登录方式       |
@@ -45,15 +55,6 @@
 
 
 > 注：Google、facebook、twitter等这些国外平台需要海外或者HK服务器才能回调成功
-
-# Documentation
-
-##You can find the tinymeng/oauth documentation on the website. Check out the Getting Started page for a quick overview.
-
-* [Getting Started](https://github.com/majiameng/OAuth2/wiki)
-* [Installation](https://github.com/majiameng/OAuth2/wiki/Installation)
-* [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
-* [Contributing Guide](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
 
 
 ### Installation
