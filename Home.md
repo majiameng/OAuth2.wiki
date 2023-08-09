@@ -87,6 +87,12 @@ composer require tinymeng/oauth:^2.0.0 -vvv
 ```
 
 
+### 配置文件
+[配置文件](https://github.com/majiameng/OAuth2/wiki/Config)
+```
+Config::get($name)  获取对应登录类型的配置
+```
+
 ### 公共方法
 
 在接口文件中，定义了4个方法，是每个第三方基类都必须实现的，用于相关的第三方登录操作和获取数据。方法名如下：
@@ -315,24 +321,8 @@ Array
 > 部分登录类型还会返回个别数据,如需返回原数据请使用 `getUserInfo()` 方法
 
 
-### 配置文件
-[配置文件](https://github.com/majiameng/OAuth2/wiki/Config)
-
-
-
-### 版本修复
+## 版本修复
 [更新日志](https://github.com/majiameng/OAuth2/wiki/Update-log)
-
-
-
-## 代码贡献
-由于测试及使用环境的限制，本项目中开发了「QQ」和「微信」「微信」等的相关登录网关。
-
-如果您有其它登录网关的需求，或者发现本项目中需要改进的代码，**_欢迎 Fork 并提交 PR！_**
-
-
-
-> 大家如果有问题要交流，就发在这里吧： [OAuth2](https://github.com/majiameng/OAuth2/issues/1) 交流 或发邮件 666@majiameng.com
 
 
 ## Star History
