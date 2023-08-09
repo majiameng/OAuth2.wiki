@@ -17,17 +17,17 @@
 > 大家如果有问题要交流，就发在这里吧： [OAuth2](https://github.com/majiameng/OAuth2/issues/1) 交流 或发邮件 666@majiameng.com
 
 
-Integrating many third party login interfaces, including qq-login、wx-login、sina-login、github-login、alipay-login、aliyum-login、douyin-login and so on
+集成了许多第三方登录界面，包括qq登录、wx登录、新浪登录、github登录、支付宝登录、百胜登录、抖音登录等
 
 # Documentation
 
-## You can find the tinymeng/oauth documentation on the website. Check out the Getting Started page for a quick overview.
+## 您可以在网站上找到tinymeng/oauth文档。查看“入门”页面以获取快速概述。
 
-* [Getting Started](https://github.com/majiameng/OAuth2/wiki)
-* [Installation](https://github.com/majiameng/OAuth2/wiki/Installation)
-* [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
-* [Contributing Guide](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
-* [Update log](https://github.com/majiameng/OAuth2/wiki/Update-log)
+* [开始](https://github.com/majiameng/OAuth2/wiki)
+* [安装](https://github.com/majiameng/OAuth2/wiki/Installation)
+* [配置文件](https://github.com/majiameng/OAuth2/wiki/Configuration)
+* [贡献指南](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
+* [更新日志](https://github.com/majiameng/OAuth2/wiki/Update-log)
 * [中文文档](https://github.com/majiameng/OAuth2/wiki/zh-cn/Home)
 
 ## 通用第三方登录说明文档
