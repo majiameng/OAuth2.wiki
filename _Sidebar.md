@@ -19,7 +19,7 @@
 
 * [中文文档](https://github.com/majiameng/OAuth2/wiki/zh-cn-Home)
 * [开始](https://github.com/majiameng/OAuth2/wiki/zh-cn-Getting-Started)
-* [安装](https://github.com/majiameng/OAuth2/wiki/zh-cn-nstallation)
+* [安装](https://github.com/majiameng/OAuth2/wiki/zh-cn-Installation)
 * [配置文件](https://github.com/majiameng/OAuth2/wiki/zh-cn-Configuration)
 
 #### 信息
