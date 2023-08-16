@@ -6,7 +6,6 @@
 * [Getting Started](https://github.com/majiameng/OAuth2/wiki/Getting-Started)
 * [Installation](https://github.com/majiameng/OAuth2/wiki/Installation)
 * [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
-* [中文文档](https://github.com/majiameng/OAuth2/wiki/zh-cn-Home)
 
 #### Information
 
