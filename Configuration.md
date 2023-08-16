@@ -1,6 +1,6 @@
-### 配置文件样例
+### Sample configuration file
 
-#### 1.微信
+#### 1.Wechat
 
 ```
 'wechat'=>[
@@ -64,7 +64,7 @@
 QQ现在可以获取`unionid`了，详见: http://wiki.connect.qq.com/unionid%E4%BB%8B%E7%BB%8D
 只需要配置参数`$config['withUnionid'] = true`，默认不会请求获取Unionid
 
-#### 3.微博
+#### 3.Sina weibo
 
 ```
 'app_id'     => '78734****',
@@ -82,7 +82,7 @@ QQ现在可以获取`unionid`了，详见: http://wiki.connect.qq.com/unionid%E4
 'callback' => 'http://majiameng.com/app/github',
 ```
 
-#### 5.支付宝
+#### 5.Alipay
 
 ```
 'app_id'      => '2016052*******',
@@ -172,7 +172,7 @@ facebook有个特殊的配置`$config['field']`，默认是`'id,name,gender,pict
 ```
 
 
-#### 11.阿里云
+#### 11.Aliyun
 
 ```
 'app_id'        => '4487**********',
