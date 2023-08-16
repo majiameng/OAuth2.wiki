@@ -24,12 +24,12 @@
 ## 您可以在网站上找到tinymeng/oauth文档。查看“入门”页面以获取快速概述。
 
 * [Wiki Home](https://github.com/majiameng/OAuth2/wiki)
-* [开始](https://github.com/majiameng/OAuth2/wiki/Getting-Started)
-* [安装](https://github.com/majiameng/OAuth2/wiki/Installation)
-* [配置文件](https://github.com/majiameng/OAuth2/wiki/Configuration)
-* [贡献指南](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
-* [更新日志](https://github.com/majiameng/OAuth2/wiki/Update-log)
-* [中文文档](https://github.com/majiameng/OAuth2/wiki/zh-cn/Home)
+* [中文文档](https://github.com/majiameng/OAuth2/wiki/zh-cn-Home)
+* [开始](https://github.com/majiameng/OAuth2/wiki/zh-cn-Getting-Started)
+* [安装](https://github.com/majiameng/OAuth2/wiki/zh-cn-Installation)
+* [配置文件](https://github.com/majiameng/OAuth2/wiki/zh-cn-Configuration)
+* [贡献指南](https://github.com/majiameng/OAuth2/wiki/zh-cn-Contributing-Guide)
+* [更新日志](https://github.com/majiameng/OAuth2/wiki/zh-cn-Update-log)
 
 ## 通用第三方登录说明文档
 

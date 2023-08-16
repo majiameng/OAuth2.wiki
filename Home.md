@@ -29,7 +29,7 @@ Integrating many third party login interfaces, including qq-login、wx-login、s
 * [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
 * [Contributing Guide](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
 * [Update log](https://github.com/majiameng/OAuth2/wiki/Update-log)
-* [中文文档](https://github.com/majiameng/OAuth2/wiki/zh%E2%80%90cn-Home)
+* [中文文档](https://github.com/majiameng/OAuth2/wiki/zh-cn-Home)
 
 ## General third-party login instructions document
 
