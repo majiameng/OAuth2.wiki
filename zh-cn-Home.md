@@ -16,8 +16,7 @@
 
 > 大家如果有问题要交流，就发在这里吧： [OAuth2](https://github.com/majiameng/OAuth2/issues/1) 交流 或发邮件 666@majiameng.com
 
-
-集成了许多第三方登录界面，包括qq登录、wx登录、新浪登录、github登录、支付宝登录、百胜登录、抖音登录等
+集成了许多第三方登录界面，包括QQ登录、微信登录、新浪登录、github登录、支付宝登录、百度登录、抖音登录、GitLab、Naver、Line、codeing、csdn、gitee等，陆续增加ing
 
 # Documentation
 
