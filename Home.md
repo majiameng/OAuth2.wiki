@@ -66,38 +66,6 @@ composer require tinymeng/oauth:^2.0.0 -vvv
 
 > The namespace used by the class library is `\\tinymeng\\oauth`
 
-### 目录结构
-
-```
-.
-├── example                         Code source file directory
-│   └── wx_proxy.php                WeChat Multi Domain Agent PHP Code Version
-│   └── weixin-authorize-proxy.html WeChat multi domain proxy HTML code version, recommended to use HTML version
-├── src                             Code source file directory
-│   ├── Connector
-│   │   ├── Gateway.php             Abstract classes that must be inherited
-│   │   └── GatewayInterface.php    Interface that must be implemented
-│   ├── Gateways
-│   │   ├── Alipay.php
-│   │   ├── Douyin.php
-│   │   ├── Facebook.php
-│   │   ├── Github.php
-│   │   ├── Google.php
-│   │   ├── Line.php
-│   │   ├── Naver.php
-│   │   ├── Qq.php
-│   │   ├── Twitter.php
-│   │   ├── Sina.php
-│   │   └── Wechat.php
-│   ├── Helper
-│   │   ├── ConstCode.php           Common constant
-│   │   └── Str.php                 String auxiliary class
-│   └── OAuth.php                   Abstract instance class
-├── composer.json                   Composer File
-├── LICENSE                         MIT License
-└── README.md                       Documentation
-```
-
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=majiameng/OAuth2&type=Date)](https://github.com/majiameng/OAuth2)

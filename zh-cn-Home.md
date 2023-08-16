@@ -65,39 +65,6 @@ composer require tinymeng/oauth:^2.0.0 -vvv
 
 > The namespace used by the class library is `\\tinymeng\\oauth`
 
-### 目录结构
-
-```
-.
-├── example                          代码源文件目录
-│   └── wx_proxy.php                微信多域名代理php代码版
-│   └── weixin-authorize-proxy.html 微信多域名代理html代码版,推荐使用html版
-├── src                              代码源文件目录
-│   ├── Connector
-│   │   ├── Gateway.php            必须继承的抽象类
-│   │   └── GatewayInterface.php   必须实现的接口
-│   ├── Gateways
-│   │   ├── Alipay.php
-│   │   ├── Douyin.php
-│   │   ├── Facebook.php
-│   │   ├── Github.php
-│   │   ├── Google.php
-│   │   ├── Line.php
-│   │   ├── Naver.php
-│   │   ├── Qq.php
-│   │   ├── Twitter.php
-│   │   ├── Sina.php
-│   │   └── Wechat.php
-│   ├── Helper
-│   │   ├── ConstCode.php          公共常量
-│   │   └── Str.php                字符串辅助类
-│   └── OAuth.php                   抽象实例类
-├── composer.json                    composer文件
-├── LICENSE                          MIT License
-└── README.md                        说明文件
-```
-
-
 ### Configuration
 [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
 ```
