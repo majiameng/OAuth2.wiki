@@ -4,23 +4,35 @@
 ```
 .
 ├── example                         代码源文件目录
-│   └── wx_proxy.php                微信多域名代理php代码版
-│   └── weixin-authorize-proxy.html 微信多域名代理html代码版,推荐使用html版
+│   ├── config
+│   │   └── params.php
+│   ├── proxy
+│   │   ├── wx_proxy.php            微信多域名代理php代码版
+│   │   └── weixin-authorize-proxy.html 微信多域名代理html代码版,推荐使用html版
+│   ├── login.php                   登录事例
+│   └── oauth2.php                  登录事例封装class
 ├── src                             代码源文件目录
 │   ├── Connector
 │   │   ├── Gateway.php             必须继承的抽象类
 │   │   └── GatewayInterface.php    必须实现的接口
 │   ├── Gateways
 │   │   ├── Alipay.php
+│   │   ├── Aliyun.php
+│   │   ├── Baidu.php
+│   │   ├── Coding.php
+│   │   ├── Csdn.php
 │   │   ├── Douyin.php
 │   │   ├── Facebook.php
+│   │   ├── Gitee.php
 │   │   ├── Github.php
+│   │   ├── Gitlab.php
 │   │   ├── Google.php
 │   │   ├── Line.php
 │   │   ├── Naver.php
+│   │   ├── Oschina.php
 │   │   ├── Qq.php
-│   │   ├── Twitter.php
 │   │   ├── Sina.php
+│   │   ├── Twitter.php
 │   │   └── Wechat.php
 │   ├── Helper
 │   │   ├── ConstCode.php           公共常量
@@ -28,6 +40,7 @@
 │   └── OAuth.php                   抽象实例类
 ├── composer.json                   Composer File
 ├── LICENSE                         MIT License
+├── README_zh_cn.md                 中文文档
 └── README.md                       Documentation
 ```
 
@@ -79,6 +92,46 @@ Config::get($name)  获取对应登录类型的配置
 ```
 
 ### 典型用法
+
+[登录代码事例](https://github.com/majiameng/OAuth2/blob/master/example/login.php)
+
+
+```php
+<?php
+/**
+ * Oauth 登录事例
+ */
+@header('Content-Type: text/html; charset=UTF-8');
+// 引用vendor
+require __DIR__.'/../vendor/autoload.php';
+require 'oauth2.php';
+
+//引入配置文件
+$params = require('config/params.php');
+
+try{
+    $name="qq";//登录类型,例:qq / google
+    $oauth = new oauth2($params);
+    if (empty($_GET['code'])) {
+        /** 登录 */
+        $result = $oauth->login($name);
+//        var_dump($result['url']);die;
+        //重定向到第三方登录页
+        header('Location: ' . $result['url']);
+    }else{
+        /** 登录回调 */
+        $result = $this->callback($name);
+        var_dump($result);die;
+    }
+}catch(Exception $e){
+    echo 'Oauth登录失败！'.$e->getMessage();
+}
+
+```
+
+[全部事例文件](https://github.com/majiameng/OAuth2/blob/master/example/)
+
+### 框架用法
 
 以ThinkPHP5为例
 
