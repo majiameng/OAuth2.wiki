@@ -1,22 +1,12 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Wiki Home](https://github.com/majiameng/OAuth2/wiki)
+* [Getting Started](https://github.com/majiameng/OAuth2/wiki/Getting-Started)
+* [Installation](https://github.com/majiameng/OAuth2/wiki/Installation)
+* [Configuration](https://github.com/majiameng/OAuth2/wiki/Configuration)
+* [中文文档](https://github.com/majiameng/OAuth2/wiki/zh%E2%80%90cn-Home)
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/majiameng/OAuth2/wiki/Update-log)
+* [Contributing Guide](https://github.com/majiameng/OAuth2/wiki/Contributing-Guide)
