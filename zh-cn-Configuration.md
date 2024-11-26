@@ -83,7 +83,6 @@ QQ现在可以获取`unionid`了，详见: http://wiki.connect.qq.com/unionid%E4
 ```
 
 #### 5.支付宝
-
 ```
 'app_id'      => '2016052*******',
 'scope'       => 'auth_user',
@@ -93,6 +92,8 @@ QQ现在可以获取`unionid`了，详见: http://wiki.connect.qq.com/unionid%E4
 'pem_public'  => '/config/cert/alipayrsaPublicKey.pem', // 支付宝公钥
 'is_sandbox' => false,   //是否是沙箱环境
 ```
+支付宝增加open_id废弃user_id https://opendocs.alipay.com/mini/0ai2i6?pathHash=13dd5946
+支付宝unionid布局 https://opendocs.alipay.com/mini/0ai2i8?pathHash=9e717ecc
 
 #### 6.Facebook
 
