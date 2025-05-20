@@ -1,5 +1,17 @@
 ### Update Log (Historical Version)
 
+2025-05-15 Update the following functions
+Tag v2.3.3
+```
+1.Modify the header of the line login request
+```
+
+2025-03-27 Update the following functions
+Tag v2.3.1
+```
+1.Add foreign Microsoft login
+```
+
 2023-07-31 Update the following functions
 Tag v2.2.3
 ```
